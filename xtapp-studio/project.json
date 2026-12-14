@@ -1,0 +1,801 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "0531d017-58bb-4fac-bbea-8b096bec7cff",
+    "name": "神的音乐控制器",
+    "device": "x4_pro",
+    "manifest": {
+      "app_id": "music_remote-b31f7d92",
+      "display_name": "神的音乐控制器",
+      "display_names": {
+        "zh": "神的音乐控制器",
+        "en": "God's Music Controller"
+      },
+      "version": "0.2.35",
+      "api": "2.26",
+      "entry": "index.lua",
+      "display": {
+        "orientation": "portrait"
+      },
+      "permissions": [
+        "net"
+      ],
+      "preload_assets": [
+        "icon_s",
+        "note",
+        "ic_prev",
+        "ic_play",
+        "ic_pause",
+        "ic_next",
+        "ic_gear",
+        "feedback_qr",
+        "app_icon_l"
+      ],
+      "author": "Mark",
+      "description": "墨水屏遥控电脑上的播放器：大封面、歌名歌手、进度条与音量、切歌与播放暂停，设置里有地址、屏幕方向、封面样式与两个二维码入口。电脑端运行 docs/mac-helper 里的小助手。",
+      "app_icon_s": "icon_s",
+      "app_icon_l": "app_icon_l"
+    },
+    "assetRefs": {
+      "app_icon_l": {
+        "bpp": 1,
+        "contentHash": "4ff4f47439bfe5a2097b1f72bf0acb6f18799654110a27aa42b9d4deb10ace04",
+        "height": 150,
+        "key": "app_icon_l",
+        "origin": "uploaded",
+        "originalFileName": "app_icon_l.png",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "device",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 150,
+          "scaleW": 200,
+          "threshold": 128
+        },
+        "rawMime": "image/png",
+        "updatedAt": 1795357656856,
+        "width": 200
+      },
+      "feedback_qr": {
+        "bpp": 1,
+        "contentHash": "c93a3761c4917aebc4ebd174d5471e4cf78770707f89bf19dc11c4b75f382a7e",
+        "height": 327,
+        "key": "feedback_qr",
+        "origin": "codex-worktree",
+        "originalFileName": "feedback_qr.png",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 327,
+          "scaleW": 337,
+          "threshold": 128
+        },
+        "rawMime": "image/png",
+        "updatedAt": 1794935670204,
+        "width": 337
+      },
+      "ic_gear": {
+        "bpp": 1,
+        "contentHash": "2ba9e0720d9e0e592e55275a27cdc20146033edd9c003d41865189fd4f1e3952",
+        "height": 28,
+        "key": "ic_gear",
+        "origin": "codex-worktree",
+        "originalFileName": "ic_gear.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 28,
+          "scaleW": 28,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794933287437,
+        "width": 28
+      },
+      "ic_next": {
+        "bpp": 1,
+        "contentHash": "5b642b37c4c8673db48ffdb706dcd5c6b287128c579f4e2c61cd004fdbe5e255",
+        "height": 48,
+        "key": "ic_next",
+        "origin": "codex-worktree",
+        "originalFileName": "ic_next.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 48,
+          "scaleW": 48,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794933279303,
+        "width": 48
+      },
+      "ic_pause": {
+        "bpp": 1,
+        "contentHash": "5e7948519283f30f83576e14b952305ab1715e1f1c8772e9c8b8459c86669b33",
+        "height": 48,
+        "key": "ic_pause",
+        "origin": "codex-worktree",
+        "originalFileName": "ic_pause.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 48,
+          "scaleW": 48,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794933283400,
+        "width": 48
+      },
+      "ic_play": {
+        "bpp": 1,
+        "contentHash": "9020990a2a0e5eec7aa64dc9c32d0ed40c2cdfd24b08e73a3538eff5a4784c47",
+        "height": 48,
+        "key": "ic_play",
+        "origin": "codex-worktree",
+        "originalFileName": "ic_play.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 48,
+          "scaleW": 48,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794933283237,
+        "width": 48
+      },
+      "ic_prev": {
+        "bpp": 1,
+        "contentHash": "f320efebe78e69b866c981b400c3a69f72d7c006c3dc976a78ac69422e80a788",
+        "height": 48,
+        "key": "ic_prev",
+        "origin": "codex-worktree",
+        "originalFileName": "ic_prev.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 48,
+          "scaleW": 48,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794933279145,
+        "width": 48
+      },
+      "icon_s": {
+        "bpp": 1,
+        "contentHash": "9fd1fee98a56d53320e8d532dc9a01025b7e8745fcb0d377410d4babcea2ce89",
+        "height": 88,
+        "key": "icon_s",
+        "origin": "codex-worktree",
+        "originalFileName": "icon_s.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 88,
+          "scaleW": 88,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794936765421,
+        "width": 88
+      },
+      "note": {
+        "bpp": 1,
+        "contentHash": "09457a1dfadded22f858760f318fe9fd8604d267053695ea38a1dfc2fd20ada9",
+        "height": 96,
+        "key": "note",
+        "origin": "codex-worktree",
+        "originalFileName": "note.svg",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": true,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "generatedInkInverted": false,
+          "generatedMatteMode": "tight",
+          "matteMode": "source-alpha",
+          "rotation": 0,
+          "scaleH": 96,
+          "scaleW": 96,
+          "threshold": 128
+        },
+        "rawMime": "image/svg+xml",
+        "updatedAt": 1794929096592,
+        "width": 96
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": null
+    }
+  },
+  "sourceFiles": [
+    "app/api.lua",
+    "app/clock.lua",
+    "app/main.lua",
+    "app/night.lua",
+    "app/qr.lua",
+    "app/settings.lua",
+    "app/theme.lua",
+    "docs/给墨水屏AI-封面专项提示词.md",
+    "docs/给墨水屏AI的提示词.md",
+    "docs/桌面端小助手改造任务书.md",
+    "docs/mac-helper/install.sh",
+    "docs/mac-helper/music_helper.py",
+    "docs/mac-helper/README.md",
+    "docs/mac-helper/stop.sh",
+    "docs/mac-helper/uninstall.sh",
+    "index.lua",
+    "lang/en.tsv",
+    "lang/zh.tsv",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "4ff4f47439bfe5a2097b1f72bf0acb6f18799654110a27aa42b9d4deb10ace04",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "device",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 150,
+        "scaleW": 200,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": "assets/raw/app_icon_l.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "feedback_qr",
+      "width": 337,
+      "height": 327,
+      "bpp": 1,
+      "contentHash": "c93a3761c4917aebc4ebd174d5471e4cf78770707f89bf19dc11c4b75f382a7e",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 327,
+        "scaleW": 337,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/feedback_qr.xic",
+      "rawPath": "assets/raw/feedback_qr.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ic_gear",
+      "width": 28,
+      "height": 28,
+      "bpp": 1,
+      "contentHash": "2ba9e0720d9e0e592e55275a27cdc20146033edd9c003d41865189fd4f1e3952",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 28,
+        "scaleW": 28,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/ic_gear.xic",
+      "rawPath": "assets/raw/ic_gear.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ic_next",
+      "width": 48,
+      "height": 48,
+      "bpp": 1,
+      "contentHash": "5b642b37c4c8673db48ffdb706dcd5c6b287128c579f4e2c61cd004fdbe5e255",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 48,
+        "scaleW": 48,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/ic_next.xic",
+      "rawPath": "assets/raw/ic_next.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ic_pause",
+      "width": 48,
+      "height": 48,
+      "bpp": 1,
+      "contentHash": "5e7948519283f30f83576e14b952305ab1715e1f1c8772e9c8b8459c86669b33",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 48,
+        "scaleW": 48,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/ic_pause.xic",
+      "rawPath": "assets/raw/ic_pause.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ic_play",
+      "width": 48,
+      "height": 48,
+      "bpp": 1,
+      "contentHash": "9020990a2a0e5eec7aa64dc9c32d0ed40c2cdfd24b08e73a3538eff5a4784c47",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 48,
+        "scaleW": 48,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/ic_play.xic",
+      "rawPath": "assets/raw/ic_play.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "ic_prev",
+      "width": 48,
+      "height": 48,
+      "bpp": 1,
+      "contentHash": "f320efebe78e69b866c981b400c3a69f72d7c006c3dc976a78ac69422e80a788",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 48,
+        "scaleW": 48,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/ic_prev.xic",
+      "rawPath": "assets/raw/ic_prev.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "icon_s",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "9fd1fee98a56d53320e8d532dc9a01025b7e8745fcb0d377410d4babcea2ce89",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 88,
+        "scaleW": 88,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/icon_s.xic",
+      "rawPath": "assets/raw/icon_s.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "note",
+      "width": 96,
+      "height": 96,
+      "bpp": 1,
+      "contentHash": "09457a1dfadded22f858760f318fe9fd8604d267053695ea38a1dfc2fd20ada9",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": true,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "generatedInkInverted": false,
+        "generatedMatteMode": "tight",
+        "matteMode": "source-alpha",
+        "rotation": 0,
+        "scaleH": 96,
+        "scaleW": 96,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/note.xic",
+      "rawPath": "assets/raw/note.bin",
+      "rawType": "image/svg+xml",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:17:38.161Z"
+}

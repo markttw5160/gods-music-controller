@@ -1,0 +1,31 @@
+{
+  "app_id": "music_remote-b31f7d92",
+  "display_name": "神的音乐控制器",
+  "display_names": {
+    "zh": "神的音乐控制器",
+    "en": "God's Music Controller"
+  },
+  "version": "0.2.35",
+  "api": "2.26",
+  "entry": "index.lua",
+  "display": {
+    "orientation": "portrait"
+  },
+  "permissions": [
+    "net"
+  ],
+  "preload_assets": [
+    "icon_s",
+    "note",
+    "ic_prev",
+    "ic_play",
+    "ic_pause",
+    "ic_next",
+    "ic_gear",
+    "app_icon_l"
+  ],
+  "author": "Mark",
+  "description": "墨水屏遥控电脑上的播放器：大封面、歌名歌手、进度条与音量、切歌与播放暂停，设置里有地址、屏幕方向、封面样式与两个二维码入口。电脑端运行 docs/mac-helper 里的小助手。",
+  "app_icon_s": "icon_s",
+  "app_icon_l": "app_icon_l"
+}

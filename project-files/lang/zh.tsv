@@ -1,0 +1,88 @@
+
+界面文字。每行 key<TAB>文字；{名字} 由 ctx.i18n:t 的参数替换。
+keys.back	返回
+keys.ok	确定
+keys.left	左
+keys.right	右
+keys.up	上
+keys.down	下
+weekday.0	周日
+weekday.1	周一
+weekday.2	周二
+weekday.3	周三
+weekday.4	周四
+weekday.5	周五
+weekday.6	周六
+app.title	神的音乐控制器
+app.watermark	皓天科技
+main.notPlaying	未在播放
+main.volume	音量
+main.noTitle	未知曲目
+main.badge.unset	未连接
+main.badge.down	未响应
+main.macDown	未响应
+main.seekUnsupported	当前播放器不支持跳转
+settings.title	欢迎使用神的音乐控制器
+settings.host	电脑地址与端口
+settings.hostTitle	电脑小助手的地址
+settings.slot.host	电脑
+settings.slot.phone	手机
+settings.slot.set	未设置
+err.io	连不上，检查地址与端口
+err.timeout	连接超时
+err.http	电脑端返回异常
+err.busy	设备网络忙，稍后再试
+err.badJson	电脑端返回内容异常
+err.helper	电脑端小助手报错
+settings.slot.hostTitle	电脑：地址与端口
+settings.slot.phoneTitle	手机：地址与端口
+settings.slot.saved	已切到{name}：{host}
+settings.empty	点这里填写，例如 192.168.1.100:8765
+settings.test	测试连接
+settings.wifiHint1	想控制播放，被控端和墨水屏端必须在同一个 WiFi 下。
+settings.wifiHint2	（两端网络不同会连不上，显示「未响应」）
+settings.testing	正在测试……
+settings.testOk	连接正常 · {ms} 毫秒
+settings.testFail	连不上（{err}）
+settings.testNoHost	还没填电脑地址
+settings.testCover	封面：{cover}
+settings.orientation	屏幕方向
+settings.oriPortrait	竖屏
+settings.oriLandscape	横屏
+settings.oriFailed	这台设备不支持切换方向
+settings.coverStyle	封面样式
+settings.night	深夜模式
+settings.nightOff	关闭
+settings.nightOn	开启
+settings.nightAuto	定时
+settings.styleAlbum	专辑图片
+settings.styleVinyl	黑胶唱片
+settings.qrGet	获取电脑 / Win / 安卓端应用
+settings.qrFeedback	应用反馈
+settings.about	神的音乐控制器 v{v}
+settings.back	回到播放
+qr.get.title	获取电脑 / Win / 安卓端应用
+qr.get.desc	扫码添加微信，获取电脑 / Win / 安卓端安装包
+qr.fb.title	联系客服
+qr.fb.desc	问题反馈、提建议、有新点子，欢迎添加客服微信，被采纳有小惊喜。
+qr.tip	微信扫一扫，添加微信
+qr.missing	二维码加载失败
+qr.back	返回设置
+diag.noAddress	还没填电脑地址
+diag.noState	正在连电脑
+diag.noMusic	未在播放，没有封面
+diag.noUrl	这首没有封面图
+diag.ok	封面已取到 {kb} KB
+diag.okCached	封面已缓存
+diag.wait	正在等轮询去取封面
+diag.http404	封面地址返回 404
+diag.timeout	取封面超时
+diag.ioError	取封面连不上
+diag.noNetwork	设备没连上 Wi-Fi
+diag.decode	封面解不出来（格式不支持）
+diag.tooLarge	封面文件太大
+diag.empty	封面返回空内容
+diag.noDecode	这台设备不能解码图片
+diag.badState	电脑端返回内容异常
+diag.other	封面诊断：{code}
+

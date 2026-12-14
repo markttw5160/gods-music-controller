@@ -1,0 +1,88 @@
+
+UI	strings. Each line is key<TAB>text; {name} is replaced by ctx.i18n:t arguments.
+keys.back	Back
+keys.ok	OK
+keys.left	Left
+keys.right	Right
+keys.up	Up
+keys.down	Down
+weekday.0	Sun
+weekday.1	Mon
+weekday.2	Tue
+weekday.3	Wed
+weekday.4	Thu
+weekday.5	Fri
+weekday.6	Sat
+app.title	God's Music Controller
+app.watermark	Haotian Tech
+main.notPlaying	Not playing
+main.volume	Vol
+main.noTitle	Unknown track
+main.badge.unset	Not connected
+main.badge.down	No response
+main.macDown	No response
+main.seekUnsupported	This player can't seek
+settings.title	Welcome to God's Music Controller
+settings.host	Computer address and port
+settings.hostTitle	Address of the computer helper
+settings.slot.host	Computer
+settings.slot.phone	Phone
+settings.slot.set	Not set
+err.io	Can't connect - check address and port
+err.timeout	Connection timed out
+err.http	Unexpected reply from the helper
+err.busy	Network busy, try again
+err.badJson	Unexpected reply from the helper
+err.helper	The helper reported an error
+settings.slot.hostTitle	Computer: address & port
+settings.slot.phoneTitle	Phone: address & port
+settings.slot.saved	Switched to {name}: {host}
+settings.empty	Tap to enter, e.g. 192.168.1.100:8765
+settings.test	Test connection
+settings.wifiHint1	To control playback, this device and the player must be on the same WiFi.
+settings.wifiHint2	(Different networks will show "No response")
+settings.testing	Testing...
+settings.testOk	Connected · {ms} ms
+settings.testFail	Can't connect ({err})
+settings.testNoHost	No computer address yet
+settings.testCover	Cover: {cover}
+settings.orientation	Screen orientation
+settings.oriPortrait	Portrait
+settings.oriLandscape	Landscape
+settings.oriFailed	This device can't rotate
+settings.coverStyle	Cover style
+settings.night	Night mode
+settings.nightOff	Off
+settings.nightOn	On
+settings.nightAuto	Auto
+settings.styleAlbum	Album art
+settings.styleVinyl	Vinyl
+settings.qrGet	Get desktop / Win / Android app
+settings.qrFeedback	Feedback
+settings.about	God's Music Controller v{v}
+settings.back	Back to player
+qr.get.title	Get desktop / Win / Android app
+qr.get.desc	Scan the code to add us on WeChat and get the desktop / Win / Android installer
+qr.fb.title	Contact support
+qr.fb.desc	Bug reports, suggestions, new ideas — add our support WeChat. Adopted ideas get a small gift.
+qr.tip	Scan with WeChat to add us
+qr.missing	QR code failed to load
+qr.back	Back to settings
+diag.noAddress	No computer address yet
+diag.noState	Connecting to computer
+diag.noMusic	Not playing, no cover
+diag.noUrl	This track has no cover
+diag.http404	Cover URL returned 404
+diag.ok	Cover loaded, {kb} KB
+diag.okCached	Cover cached
+diag.wait	Waiting for the next poll to fetch the cover
+diag.timeout	Cover request timed out
+diag.ioError	Cover request failed
+diag.noNetwork	Device has no Wi-Fi
+diag.decode	Cover could not be decoded
+diag.tooLarge	Cover file is too large
+diag.empty	Cover body was empty
+diag.noDecode	This device cannot decode images
+diag.badState	Computer returned bad data
+diag.other	Cover status: {code}
+
